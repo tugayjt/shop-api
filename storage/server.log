@@ -3,3 +3,6 @@ INFO Product created
 WARNING Slow query
 ERROR Database timeout
 INFO Request completed
+INFO User authenticated
+ERROR Payment failed
+INFO Server restarted
